@@ -1,6 +1,6 @@
-run      : 48439224051  job_status=success  utc=2026-12-10T00:26:44Z
+run      : 48449154354  job_status=success  utc=2026-12-10T01:35:27Z
 market   : CLOSE  asOf=2026-12-09 15:00:00  id=80
-npt now  : 2026-12-10 06:11:46 Thu
+npt now  : 2026-12-10 07:20:29 Thu
 freshness: latest floorsheet date=2026-12-09 ingested_at=2026-12-10 00:26:11.670984
   floorsheet      rows=  537,299  range=2026-08-19..2026-12-09
   eod_price       rows=   96,001  range=2025-08-19..2026-12-09
