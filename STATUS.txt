@@ -1,6 +1,6 @@
-run      : 49719134493  job_status=success  utc=2026-12-16T04:37:13Z
-market   : CLOSE  asOf=2026-12-15 15:00:00  id=80
-npt now  : 2026-12-16 10:22:16 Wed
+run      : 49723144898  job_status=success  utc=2026-12-16T05:07:41Z
+market   : Pre Open CLOSE  asOf=2026-12-16 10:45:00  id=80
+npt now  : 2026-12-16 10:52:44 Wed
 freshness: latest floorsheet date=2026-12-15 ingested_at=2026-12-16 04:37:03.345163
   floorsheet      rows=  639,967  range=2026-08-19..2026-12-15
   eod_price       rows=   97,079  range=2025-08-19..2026-12-15
