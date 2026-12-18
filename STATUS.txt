@@ -1,7 +1,7 @@
-run      : 50111016744  job_status=success  utc=2026-12-17T17:17:00Z
-market   : CLOSE  asOf=2026-12-17 15:00:00  id=80
-npt now  : 2026-12-17 23:02:04 Thu
-freshness: latest floorsheet date=2026-12-17 ingested_at=2026-12-17 16:07:37.847553
-  floorsheet      rows=  669,281  range=2026-08-19..2026-12-17
-  eod_price       rows=   97,430  range=2025-08-19..2026-12-17
+run      : 50332328236  job_status=success  utc=2026-12-18T16:00:19Z
+market   : CLOSE  asOf=2026-12-18 15:00:00  id=80
+npt now  : 2026-12-18 21:45:22 Fri
+freshness: latest floorsheet date=2026-12-18 ingested_at=2026-12-18 16:00:11.189684
+  floorsheet      rows=  699,273  range=2026-08-19..2026-12-18
+  eod_price       rows=   97,790  range=2025-08-19..2026-12-18
   index_intraday  rows=        0  range=None..None
