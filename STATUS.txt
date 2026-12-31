@@ -1,6 +1,6 @@
-run      : 53008904646  job_status=success  utc=2026-12-31T17:35:52Z
+run      : 53019817080  job_status=success  utc=2026-12-31T18:48:49Z
 market   : CLOSE  asOf=2026-12-31 15:00:00  id=80
-npt now  : 2026-12-31 23:20:55 Thu
+npt now  : 2027-01-01 00:33:52 Fri
 freshness: latest floorsheet date=2026-12-31 ingested_at=2026-12-31 17:35:43.713093
   floorsheet      rows=  788,385  range=2026-08-19..2026-12-31
   eod_price       rows=   98,498  range=2025-08-19..2026-12-31
